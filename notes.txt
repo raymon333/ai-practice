@@ -1,0 +1,4 @@
+Python is useful for automation.
+Python is important for DevOps.
+I use Python to automate tasks.
+Python makes automation easier.
